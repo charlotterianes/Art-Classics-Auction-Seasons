@@ -1,0 +1,26 @@
+period,house,scope,total_usd_m,kind,source,note
+2023-05,Phillips,week,108.0,reported,Heni (19 May 2025),Marquee-week total incl. fees
+2024-05,Christie's,week,643.0,reported,Heni (19 May 2025),Marquee-week total incl. fees
+2024-05,Phillips,week,109.0,reported,Heni (19 May 2025),Marquee-week total incl. fees
+2025-05,Christie's,week,693.0,reported,Christie's (15 May 2025),Six sales; 123% of low estimate
+2025-05,Phillips,week,73.0,reported,Heni (19 May 2025),Marquee-week total incl. fees
+2025-05,Sotheby's,week,497.9,derived,Apollo (24 May 2026),Back-calculated from Sotheby's May 2026 total being up 82.5% on May 2025
+2026-05,Christie's,week,1450.0,reported,Barnebys,Highest spring total in Christie's history
+2026-05,Sotheby's,week,908.6,reported,Sotheby's; Apollo,New York spring season 14-20 May
+2026-05,Phillips,week,145.7,reported,Apollo (24 May 2026),Includes fees
+2026-05,All three houses,week,2504.3,derived,Sum of the three house totals above,Press quotes range from about $1.8B (evening sales) to more than $2.5B (whole week) depending on scope
+2026-05,Phillips,evening,115.2,reported,Art Newspaper (20 May 2026),Sold out; more than double the 2025 equivalent
+2026-05,Sotheby's,evening,303.3,reported,Art Newspaper (20 May 2026),Modern evening auction only
+2026-05,Christie's,evening,630.8,reported,Breaking New York,Newhouse evening sale
+2025-11,All three houses,evening,1900.0,reported,Artnet via Artplugged,Equivalent evening sales one year before Nov 2026
+2025-11,Sotheby's,evening,706.0,reported,Artsy; Sotheby's,Two evening sales on 18 Nov 2025 (Lauder collection plus Now & Contemporary)
+2025-11,Sotheby's,week,1170.0,reported,Sotheby's,The New York Sales; highest series since 2021
+2025-11,Christie's,evening,813.5,reported,Artnet,Two main evening sales
+2025-11,Christie's,evening 20th century,471.7,reported,Artsy,20th Century Evening Sale only
+2025-11,Phillips,evening,67.3,reported,Art Newspaper (20 May 2026),Incl. fees
+2026-11,All three houses,evening,2030.0,reported,ARTDAI via USA Art News; Artnet,Highest since 2022; clears combined low estimate of about $1.7B
+2026-11,All three houses,week,2440.0,reported,Artnet News via Artplugged,Whole week 16-20 Nov. Ocula quotes about $2.8B for the week; definitions differ
+2026-11,Sotheby's,evening,1160.0,reported,ARTDAI via USA Art News,Evening sales
+2026-11,Sotheby's,evening night,777.8,reported,Artsy; Ocula,Wednesday 18 Nov: highest single-night total in the house's history
+2026-11,Christie's,evening 20th century,626.6,reported,Artsy; Whitewall,20th Century Evening Sale on 17 Nov
+2026-11,Christie's,evening 21st century,146.0,reported,Ocula,Thursday 19 Nov
